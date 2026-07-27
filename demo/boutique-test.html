@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width" />
+  <title>Boutique de test CodeClair</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; color: #ecf1f7; background: #0b0e13; font-family: Inter, system-ui, sans-serif; }
+    main { width: min(540px, calc(100% - 32px)); padding: 30px; border: 1px solid #29303a; border-radius: 22px; background: #141820; }
+    h1 { margin-top: 0; }
+    .product, .summary { display: flex; justify-content: space-between; padding: 16px 0; border-bottom: 1px solid #29303a; }
+    .promo { margin: 20px 0; padding: 15px; border-radius: 14px; background: #0e1218; }
+    label { display: block; margin-bottom: 8px; color: #abb4c2; font-size: 13px; }
+    input { width: calc(100% - 112px); padding: 11px; border: 1px solid #343c48; border-radius: 9px; color: #fff; background: #141922; }
+    button { padding: 11px 15px; border: 0; border-radius: 9px; color: #05100b; background: #42dda0; font-weight: 800; cursor: pointer; }
+    #message { min-height: 20px; margin: 10px 0 0; font-size: 12px; }
+    .success { color: #55e3aa; } .error { color: #ed8992; }
+    .total { font-size: 20px; font-weight: 900; }
+    #remove { display: none; margin-top: 10px; padding: 0; color: #91a0b3; background: transparent; font-size: 11px; text-decoration: underline; }
+    code { color: #56e1aa; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Panier de démonstration</h1>
+    <p>Code visible sur la page : <code>KAZ20</code></p>
+    <div class="product"><span>Casque audio</span><strong>129,90 €</strong></div>
+    <section class="promo">
+      <label for="promo">Code promo ou bon de réduction</label>
+      <input id="promo" name="coupon_code" placeholder="Saisir votre code promo" />
+      <button id="apply" type="button">Appliquer</button>
+      <div id="message" role="alert" aria-live="polite"></div>
+      <button id="remove" type="button">Supprimer le code promo</button>
+    </section>
+    <div class="summary total" data-total><span>Total TTC</span><strong id="total">129,90 €</strong></div>
+  </main>
+  <script>
+    const prices = { KAZ20: 103.92, WELCOME10: 116.91, BIENVENUE10: 116.91 };
+    const input = document.querySelector('#promo');
+    const message = document.querySelector('#message');
+    const total = document.querySelector('#total');
+    const remove = document.querySelector('#remove');
+    function reset() {
+      total.textContent = '129,90 €';
+      message.textContent = '';
+      message.className = '';
+      remove.style.display = 'none';
+    }
+    document.querySelector('#apply').addEventListener('click', () => {
+      const code = input.value.trim().toUpperCase();
+      window.setTimeout(() => {
+        if (prices[code]) {
+          total.textContent = prices[code].toFixed(2).replace('.', ',') + ' €';
+          message.textContent = 'Code appliqué avec succès';
+          message.className = 'success';
+          remove.style.display = 'inline-block';
+        } else {
+          reset();
+          message.textContent = 'Ce code est invalide ou expiré';
+          message.className = 'error';
+        }
+      }, 280);
+    });
+    remove.addEventListener('click', reset);
+  </script>
+</body>
+</html>

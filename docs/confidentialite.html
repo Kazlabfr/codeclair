@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Politique de confidentialité — CodeClair</title>
+<meta name="description" content="Politique de confidentialité de l'extension CodeClair : ce qui est collecté, ce qui ne l'est jamais, et pourquoi.">
+<style>
+  :root { --bg: #0d1017; --text: #e8ecf3; --muted: #a6adbb; --accent: #34e29a; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: var(--bg); color: var(--text); font: 400 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 64px 24px 80px; }
+  a { color: var(--accent); }
+  h1 { font-size: 32px; margin-bottom: 6px; letter-spacing: -0.01em; }
+  .updated { color: var(--muted); font-size: 14px; margin-bottom: 40px; }
+  h2 { font-size: 21px; margin: 36px 0 12px; color: var(--accent); }
+  p, li { color: var(--muted); }
+  strong { color: var(--text); }
+  ul { margin: 10px 0 10px 22px; }
+  .back { display: inline-block; margin-bottom: 28px; text-decoration: none; font-size: 14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="index.html">← CodeClair</a>
+  <h1>Politique de confidentialité</h1>
+  <p class="updated">Extension CodeClair — dernière mise à jour : juillet 2026</p>
+
+  <h2>Résumé</h2>
+  <p>CodeClair ne collecte <strong>aucune donnée personnelle</strong>. La recherche communautaire (activée par défaut, désactivable à tout moment) n'envoie que le nom de domaine de la boutique. La contribution de résultats est désactivée par défaut. En mode local, aucune donnée ne quitte votre navigateur.</p>
+
+  <h2>Permissions demandées</h2>
+  <ul>
+    <li><strong>activeTab</strong> : accès temporaire à la page, uniquement lorsque vous ouvrez CodeClair ;</li>
+    <li><strong>scripting</strong> : injection du moteur de test dans cet onglet, à votre demande ;</li>
+    <li><strong>storage</strong> : réglages et historique conservés localement sur votre appareil.</li>
+  </ul>
+  <p>Le manifeste ne contient <strong>aucun accès permanent aux sites</strong> (« host_permissions ») ni outil d'analyse d'audience. L'accès au serveur communautaire est facultatif et demandé pour son seul domaine.</p>
+
+  <h2>Mode local</h2>
+  <p>Lorsque la communauté est désactivée, aucune donnée ne quitte le navigateur.</p>
+
+  <h2>Recherche communautaire (facultative)</h2>
+  <p>Lorsqu'elle est activée, CodeClair envoie uniquement le <strong>domaine</strong> de la boutique, par exemple <code>nike.com</code>, afin de demander les codes connus. Ne sont <strong>jamais</strong> envoyés : l'URL complète, le contenu du panier, les produits, le total, l'adresse, l'identité, les moyens de paiement.</p>
+
+  <h2>Contribution anonyme (désactivée par défaut)</h2>
+  <p>Si vous l'activez, CodeClair transmet : le domaine de la boutique, le code testé, le résultat (« fonctionne » ou « refusé »), et l'économie constatée avec sa devise lorsqu'elles sont détectables.</p>
+  <p>Un identifiant aléatoire local est transformé côté serveur avec un secret et l'adresse réseau afin de limiter les abus. L'identifiant brut et l'adresse réseau brute <strong>ne sont pas enregistrés</strong> dans la base. Les rapports sont agrégés pour établir la fiabilité des codes et ne peuvent pas être rattachés à une personne identifiée.</p>
+
+  <h2>Absence de monétisation cachée</h2>
+  <p>CodeClair n'injecte <strong>aucun lien, cookie ou identifiant d'affiliation</strong>. Il n'altère pas l'origine de la navigation et ne revend aucune donnée.</p>
+
+  <h2>Suppression</h2>
+  <p>Vous pouvez effacer votre historique local depuis les réglages de l'extension. Les données communautaires étant anonymisées, elles ne constituent pas des données personnelles au sens du RGPD.</p>
+
+  <h2>Contact</h2>
+  <p>Pour toute question : <a href="mailto:kzim@free.fr">kzim@free.fr</a></p>
+</div>
+</body>
+</html>

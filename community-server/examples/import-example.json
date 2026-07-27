@@ -1,0 +1,16 @@
+{
+  "source": {
+    "name": "Promotions officielles de la boutique",
+    "url": "https://www.exemple.fr/promotions",
+    "type": "merchant",
+    "licenseNote": "Page publique officielle du marchand, vérifiée le 27/07/2026"
+  },
+  "coupons": [
+    {
+      "domain": "exemple.fr",
+      "code": "BIENVENUE10",
+      "terms": "10 % sur une première commande",
+      "expiresAt": "2026-12-31T23:59:59Z"
+    }
+  ]
+}

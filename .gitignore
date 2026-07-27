@@ -1,0 +1,8 @@
+node_modules/
+dist/
+community-server/.wrangler/
+*.zip
+.DS_Store
+import-kindred-fr.sh
+kindred-dataset/
+kindred-codes-fr.jsonl

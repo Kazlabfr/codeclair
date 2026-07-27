@@ -1,0 +1,34 @@
+{
+  "name": "codeclair",
+  "private": true,
+  "version": "0.3.0",
+  "type": "module",
+  "scripts": {
+    "build": "npm run clean && tsc --noEmit && vite build && esbuild src/content/index.ts --bundle --outfile=dist/content.js --format=iife --target=chrome120 --define:__CODECLAIR_VERSION__='\"0.3.0\"'",
+    "clean": "node -e \"import('node:fs').then(({rmSync})=>rmSync('dist',{recursive:true,force:true}))\"",
+    "test": "vitest run",
+    "verify:dist": "node scripts/verify-dist.mjs",
+    "check": "npm run test && npm run build && npm run verify:dist",
+    "community:dev": "wrangler dev --config community-server/wrangler.toml",
+    "community:migrate:local": "wrangler d1 migrations apply codeclair-community --local --config community-server/wrangler.toml",
+    "community:import:kindred": "node community-server/scripts/import-kindred.mjs"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^6.0.4",
+    "vite": "^8.1.5",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.2.2",
+    "@types/node": "^26.1.1",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@cloudflare/workers-types": "^5.20260727.1",
+    "esbuild": "^0.28.1",
+    "jsdom": "^29.1.1",
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.10",
+    "wrangler": "^4.114.0"
+  }
+}

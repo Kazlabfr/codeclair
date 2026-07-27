@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CodeClair — Vos codes promo. Votre navigateur. Zéro pistage.</title>
+<meta name="description" content="CodeClair trouve et teste les codes promo directement dans votre panier, sans tracker, sans lien d'affiliation caché, sans revente de données. Extension open source pour Chrome et Brave.">
+<style>
+  :root {
+    --bg: #0d1017; --card: #151a24; --card2: #1a2030;
+    --text: #e8ecf3; --muted: #8b93a2; --accent: #34e29a; --accent-dark: #22cb89;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: var(--bg); color: var(--text); font: 400 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+  header.hero { padding: 88px 0 64px; text-align: center; }
+  .logo { display: inline-grid; place-items: center; width: 72px; height: 72px; border-radius: 22px; background: linear-gradient(135deg, #63efb9, #22cb89); color: #06120d; font-size: 40px; font-weight: 800; margin-bottom: 24px; }
+  h1 { font-size: clamp(30px, 5.5vw, 46px); line-height: 1.15; letter-spacing: -0.02em; }
+  h1 em { font-style: normal; color: var(--accent); }
+  .tagline { margin: 18px auto 0; max-width: 560px; color: var(--muted); font-size: 18px; }
+  .cta-row { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-top: 34px; }
+  .btn { display: inline-block; padding: 14px 26px; border-radius: 14px; text-decoration: none; font-weight: 700; font-size: 15px; }
+  .btn.primary { color: #06120d; background: linear-gradient(135deg, #63efb9, #22cb89); box-shadow: 0 10px 30px rgba(34, 203, 137, .25); }
+  .btn.ghost { color: var(--text); border: 1px solid #2a3245; }
+  .badge-soon { display: inline-block; margin-top: 12px; color: var(--muted); font-size: 13px; }
+  section { padding: 56px 0; }
+  h2 { font-size: 26px; margin-bottom: 28px; letter-spacing: -0.01em; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+  .card { background: var(--card); border: 1px solid #222a3b; border-radius: 18px; padding: 24px; }
+  .card .ico { font-size: 26px; }
+  .card h3 { margin: 12px 0 8px; font-size: 17px; }
+  .card p { color: var(--muted); font-size: 14.5px; }
+  .privacy { background: var(--card2); border-radius: 22px; padding: 36px; margin-top: 8px; }
+  .privacy ul { margin: 16px 0 0 2px; list-style: none; }
+  .privacy li { padding: 7px 0 7px 30px; position: relative; color: var(--muted); }
+  .privacy li::before { content: "✓"; position: absolute; left: 4px; color: var(--accent); font-weight: 800; }
+  .steps { counter-reset: step; }
+  .steps .card { position: relative; padding-left: 68px; margin-bottom: 14px; }
+  .steps .card::before { counter-increment: step; content: counter(step); position: absolute; left: 22px; top: 22px; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 10px; background: #1e2533; color: var(--accent); font-weight: 800; }
+  .honest { border-left: 3px solid var(--accent); padding: 4px 0 4px 20px; color: var(--muted); font-size: 15px; }
+  footer { padding: 44px 0 60px; border-top: 1px solid #1d2434; color: var(--muted); font-size: 14px; }
+  footer a { color: var(--accent); text-decoration: none; }
+  footer .links { display: flex; gap: 22px; flex-wrap: wrap; margin-top: 10px; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="logo">%</div>
+    <h1>Vos codes promo.<br>Votre navigateur. <em>Zéro pistage.</em></h1>
+    <p class="tagline">CodeClair trouve et teste les codes promo directement dans votre panier — sans tracker, sans lien d'affiliation caché, sans revente de vos données.</p>
+    <div class="cta-row">
+      <a class="btn primary" href="#" id="install-link">Bientôt sur le Chrome Web Store</a>
+      <a class="btn ghost" href="confidentialite.html">Politique de confidentialité</a>
+    </div>
+    <span class="badge-soon">Extension en lancement — open source, licence MIT</span>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>Pourquoi CodeClair ?</h2>
+    <div class="grid">
+      <div class="card"><span class="ico">🧪</span><h3>Test réel dans le panier</h3><p>CodeClair applique chaque code dans votre panier et mesure la vraie différence sur le total. Pas de promesse : un résultat constaté.</p></div>
+      <div class="card"><span class="ico">🛡️</span><h3>Aucun accès permanent</h3><p>L'extension n'agit que lorsque vous l'ouvrez, sur l'onglet actif uniquement. Aucune permanence, aucune lecture de votre navigation.</p></div>
+      <div class="card"><span class="ico">🤝</span><h3>Communauté transparente</h3><p>Les codes qui marchent montent, les codes morts disparaissent — grâce aux tests réels partagés anonymement par ceux qui le veulent bien.</p></div>
+      <div class="card"><span class="ico">🚫</span><h3>Zéro affiliation cachée</h3><p>Contrairement à d'autres extensions de codes promo, CodeClair n'injecte jamais de lien ou cookie d'affiliation et ne détourne aucune commission.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="privacy">
+      <h2>Vie privée, par construction</h2>
+      <p class="honest">Seul le nom de domaine de la boutique (ex. <strong>nike.com</strong>) est envoyé pour chercher des codes — recherche désactivable à tout moment dans les réglages.</p>
+      <ul>
+        <li>Jamais l'URL complète, ni le contenu du panier, ni le total</li>
+        <li>Jamais d'identité, d'adresse ou de moyen de paiement</li>
+        <li>Contribution anonyme désactivée par défaut</li>
+        <li>Historique local effaçable à tout moment</li>
+        <li>Trois permissions seulement : onglet actif, injection du testeur, stockage local</li>
+        <li>Code source ouvert — vérifiable par n'importe qui</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Comment ça marche</h2>
+    <div class="steps">
+      <div class="card"><h3>Ouvrez votre panier</h3><p>Sur la page panier ou paiement d'une boutique en ligne, cliquez sur l'icône CodeClair.</p></div>
+      <div class="card"><h3>CodeClair analyse la page</h3><p>Champ promo, bouton d'application, total : tout est détecté automatiquement, avec des garde-fous pour ne jamais toucher au paiement.</p></div>
+      <div class="card"><h3>Les codes sont testés un par un</h3><p>Codes communautaires, codes vus sur la page et vos codes personnels. Le meilleur est réappliqué automatiquement.</p></div>
+      <div class="card"><h3>Vous économisez — ou vous savez</h3><p>Économie confirmée sur le total, ou verdict honnête : aucun gain trouvé. Jamais de fausse promesse.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Honnêteté d'abord</h2>
+    <p class="honest">CodeClair est un projet jeune. Sa base de codes grandit avec sa communauté : chaque test réel la rend plus fiable. Un moteur générique ne peut pas garantir la compatibilité avec toutes les boutiques — le résultat doit toujours être vérifié avant paiement. Nous préférons cette transparence aux promesses impossibles.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <strong style="color:var(--text)">CodeClair</strong> — extension open source sous licence MIT.
+    <div class="links">
+      <a href="confidentialite.html">Confidentialité</a>
+      <a href="https://github.com/Kazlabfr/codeclair">Code source</a>
+      <a href="mailto:kzim@free.fr">Contact</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
